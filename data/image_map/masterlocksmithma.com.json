@@ -1,0 +1,36 @@
+{
+ "hero": "g32.jpg",
+ "gallery": [
+  "g1.jpg",
+  "g3.jpg",
+  "g4.jpg",
+  "g16.jpg",
+  "g24.jpg",
+  "g39.jpg",
+  "g0.jpg",
+  "g15.jpg",
+  "g8.jpg"
+ ],
+ "products": {
+  "emergency-lockout-service": "g22.jpg",
+  "car-lockout-service": "g5.jpg",
+  "car-key-replacement": "g1.jpg",
+  "key-fob-programming": "g3.jpg",
+  "ignition-repair": "g4.jpg",
+  "broken-key-extraction": "g2.jpg",
+  "lock-rekeying": "g25.jpg",
+  "deadbolt-lock-installation": "g7.jpg",
+  "smart-lock-installation": "g42.jpg",
+  "commercial-locksmith-access-control": "g10.jpg",
+  "safe-opening": "g36.jpg",
+  "key-duplication": "g24.jpg",
+  "house-lockout-service": "g26.jpg",
+  "commercial-lockout-service": "g18.jpg",
+  "spare-car-key": "g16.jpg",
+  "car-door-lock-repair": "g9.jpg",
+  "lock-repair": "g35.jpg",
+  "high-security-locks": "g17.jpg",
+  "master-key-systems": "g8.jpg",
+  "panic-bar-installation": "g13.jpg"
+ }
+}
