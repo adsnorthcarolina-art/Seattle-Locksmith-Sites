@@ -1147,7 +1147,7 @@
     "street": "",
     "phone": "857-403-9947",
     "email": "bostonlocksmithservicema@gmail.com",
-    "since": "2011",
+    "since": "2007",
     "palette": 6,
     "gtm": "",
     "maps": {
@@ -1180,20 +1180,13 @@
       "Mattapan",
       "Leather District"
     ],
-    "nearby": [
-      "Cambridge",
-      "Somerville",
-      "Brookline",
-      "Newton",
-      "Quincy",
-      "Revere",
-      "Chelsea",
-      "Everett",
-      "Malden",
-      "Medford"
-    ],
+    "nearby": ["Newton", "Quincy", "Revere", "Belmont", "Everett", "Medford", "Waltham", "Stoneham", "Arlington", "Cambridge", "Lexington", "Watertown", "Burlington", "Somerville", "Wilmington", "Winchester", "Chelsea", "Wakefield", "North Reading"],
     "social": {
-      "facebook": "https://www.facebook.com/profile.php?id=61579822794253"
+      "facebook": "https://www.facebook.com/profile.php?id=61579822794253",
+      "instagram": "https://www.instagram.com/bostonlocksmithservice",
+      "x": "https://x.com/bostonlocksmi",
+      "youtube": "https://www.youtube.com/@BostonLocksmithservice-u6k",
+      "tiktok": "https://www.tiktok.com/@bostonlocksmithservice"
     },
     "place_id": "",
     "cid": "11132504361684141476",
