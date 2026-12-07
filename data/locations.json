@@ -1290,7 +1290,7 @@
     "street": "",
     "phone": "857-290-5109",
     "email": "carkeylocksmithma@gmail.com",
-    "since": "2021",
+    "since": "2003",
     "palette": 15,
     "gtm": "",
     "maps": {
@@ -1324,22 +1324,26 @@
       "Leather District"
     ],
     "nearby": [
-      "Cambridge",
-      "Somerville",
-      "Brookline",
-      "Milton",
-      "Quincy",
-      "Newton",
       "Dedham",
-      "Chelsea",
+      "Milton",
+      "Newton",
+      "Quincy",
       "Revere",
+      "Medford",
+      "Waltham",
+      "Brookline",
+      "Cambridge",
+      "Watertown",
+      "Somerville",
+      "Chelsea",
       "Everett"
     ],
     "social": {
       "facebook": "https://www.facebook.com/Carkeylocksmithma/",
       "x": "https://x.com/carkeylocksmitm",
       "instagram": "https://www.instagram.com/carkeylocksmithma/",
-      "tiktok": "https://www.tiktok.com/@carkeylocksmithboston"
+      "tiktok": "https://www.tiktok.com/@carkeylocksmithboston",
+      "youtube": "https://www.youtube.com/@carkeylocksmithboston"
     },
     "place_id": "",
     "cid": "8337121677192448339",
