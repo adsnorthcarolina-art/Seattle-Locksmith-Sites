@@ -754,7 +754,9 @@ def rating_blocks(loc):
         "trust_license_li": trust_license_li(loc),
         "hero_badge": f'<p class="rating badge">{label}Licensed &amp; insured · Since {since}</p>',
         "trust_rating_li": f'<li><span class="ico">{ICONS["star"]}</span><div><b>{owned or "Local"} business</b><span>Based in {loc["city"]}, since {since}</span></div></li>',
-        "footer_rating_li": f'<li>{owned} business</li>' if owned else "",
+        "footer_rating_li": (f'<li>{owned} business</li>' if owned else "") + (
+            f'<li><a href="{REVIEWS["write_url"]}" target="_blank" rel="noopener">Review us on Google</a></li>'
+            if "/review" in REVIEWS.get("write_url", "") else ""),
     }
 
 
