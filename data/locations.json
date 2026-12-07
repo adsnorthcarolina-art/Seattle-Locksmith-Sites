@@ -1133,5 +1133,142 @@
       "code": "MIKE10",
       "until": "2026-12-31"
     }
+  },
+  {
+    "domain": "bostonlocksmithsservice.com",
+    "county": "Suffolk County",
+    "region_place": "Greater Boston",
+    "blog": ["how-much-does-a-locksmith-cost","how-to-spot-a-locksmith-scam","locked-out-what-not-to-do","lost-car-keys-what-to-do","rekey-vs-replace-locks"],
+    "business": "Boston Locksmith Service",
+    "city": "Boston",
+    "state": "Massachusetts",
+    "st": "MA",
+    "zip": "02118",
+    "street": "",
+    "phone": "857-403-9947",
+    "email": "bostonlocksmithservicema@gmail.com",
+    "since": "2007",
+    "palette": 6,
+    "gtm": "",
+    "maps": {
+      "google": "https://maps.google.com/?cid=11132504361684141476"
+    },
+    "maps_embed": "",
+    "neighborhoods": [
+      "South End",
+      "Back Bay",
+      "Beacon Hill",
+      "Downtown",
+      "North End",
+      "West End",
+      "Chinatown",
+      "Bay Village",
+      "Fenway-Kenmore",
+      "Mission Hill",
+      "Roxbury",
+      "South Boston",
+      "Seaport District",
+      "Dorchester",
+      "Jamaica Plain",
+      "Allston",
+      "Brighton",
+      "Charlestown",
+      "East Boston",
+      "Roslindale",
+      "West Roxbury",
+      "Hyde Park",
+      "Mattapan",
+      "Leather District"
+    ],
+    "nearby": ["Newton", "Quincy", "Revere", "Belmont", "Everett", "Medford", "Waltham", "Stoneham", "Arlington", "Cambridge", "Lexington", "Watertown", "Burlington", "Somerville", "Wilmington", "Winchester", "Chelsea", "Wakefield", "North Reading"],
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=61579822794253",
+      "instagram": "https://www.instagram.com/bostonlocksmithservice",
+      "x": "https://x.com/bostonlocksmi",
+      "youtube": "https://www.youtube.com/@BostonLocksmithservice-u6k",
+      "tiktok": "https://www.tiktok.com/@bostonlocksmithservice"
+    },
+    "place_id": "",
+    "cid": "11132504361684141476",
+    "sms": "857-403-9947",
+    "whatsapp": "",
+    "nicknames": [
+      "Beantown",
+      "the Hub",
+      "the City on a Hill"
+    ],
+    "area_code": "617",
+    "region_terms": [
+      "Greater Boston",
+      "Suffolk County",
+      "Massachusetts Bay",
+      "New England"
+    ],
+    "airport": "BOS",
+    "form_backend": "web3forms",
+    "web3forms_key": "70f90148-447c-40e6-9aa0-c8a87b435cf6",
+    "theme": "b",
+    "subnav": true,
+    "owned": "Veteran-owned",
+    "geo": [
+      42.3411,
+      -71.0723
+    ],
+    "gallery": [
+      [
+        "m05.jpg",
+        "{{business}} mobile workshop van, stocked for jobs in {{city}}",
+        1274,
+        1400
+      ],
+      [
+        "m23.jpg",
+        "Remote-head car key replaced for a {{city}} driver",
+        675,
+        1200
+      ],
+      [
+        "m06.jpg",
+        "Lock cylinders rekeyed by {{business}}",
+        1200,
+        675
+      ],
+      [
+        "m15.jpg",
+        "Keypad smart lock installed at a {{city}} home",
+        900,
+        1200
+      ],
+      [
+        "m33.jpg",
+        "Smart key programmed on site in {{city}}",
+        779,
+        1200
+      ],
+      [
+        "m13.jpg",
+        "Gun safes serviced by {{business}}",
+        1200,
+        788
+      ],
+      [
+        "m26.jpg",
+        "Car key cut and programmed in {{city}}",
+        970,
+        1200
+      ],
+      [
+        "m19.jpg",
+        "Key fob made for a {{city}} customer",
+        675,
+        1200
+      ],
+      [
+        "m09.jpg",
+        "Deadbolt serviced on a {{city}} front door",
+        675,
+        1200
+      ]
+    ]
   }
 ]
