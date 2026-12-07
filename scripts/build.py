@@ -522,6 +522,7 @@ def fields(loc):
         "year": str(datetime.date.today().year),
         "today_long": datetime.date.today().strftime("%B %-d, %Y"),
         "state_name": loc["state"].strip(),
+        "county": loc.get("county", "King County"), "region_place": loc.get("region_place", "Puget Sound region"),
         "nearby_inline": joined(nearby), "nearby_short": ", ".join(nearby[:4]) if nearby else "the surrounding area",
         "nearby_list": "\n      ".join(f"<li>{htmlmod.escape(n)}</li>" for n in nearby) or "<li>Surrounding communities</li>",
         "hoods_short": ", ".join(hoods[:6]) if hoods else "every neighborhood",
