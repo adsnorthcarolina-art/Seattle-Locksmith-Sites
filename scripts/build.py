@@ -102,7 +102,7 @@ PALETTES = [
     ("#0B2545", "#1BA3E0", "#0B2545", "#F2F6FA"),  # navy + sky blue (Master Locksmith Seattle logo)
     ("#0E2F36", "#12DCE4", "#0E2F36", "#EEF9FA"),  # dark teal + cyan (Seattle Locksmith GBP logo)
     ("#26292D", "#F9A12B", "#1E1F21", "#F6F4F1"),  # charcoal + Speedy orange (Speedy Locksmith GBP logo)
-    ("#00303E", "#00A6D0", "#00222C", "#EEF7FA"),  # deep teal + cyan (Car Key Locksmith Boston logo; ink darkened for footer contrast)
+    ("#00303E", "#00A6D0", "#00222C", "#EEF7FA", "#007D9E"),  # deep teal + cyan (Car Key Locksmith Boston logo; ink darkened for footer contrast)
     ("#1B2A12", "#6DB33F", "#12200B", "#F3F6EE"),  # dark green + logo green (Master Locksmith Boston logo)
 ]
 
@@ -121,12 +121,13 @@ def mix(a, b, t):
 
 
 def palette_for(idx):
-    ink, signal, signal_ink, paper = PALETTES[idx % len(PALETTES)]
+    ink, signal, signal_ink, paper, *rest = PALETTES[idx % len(PALETTES)]
+    signal_text = rest[0] if rest else signal  # accent used as TEXT on white (theme b); defaults to the accent itself
     return {
         "c_ink": ink, "c_ink2": mix(ink, "#FFFFFF", 0.07), "c_ink3": mix(ink, "#FFFFFF", 0.16),
         "c_steel": mix(ink, "#FFFFFF", 0.22), "c_mist": mix(ink, "#FFFFFF", 0.52),
         "c_panel": mix(paper, ink, 0.07), "c_paper": paper, "c_signal": signal,
-        "c_signal_hover": mix(signal, "#FFFFFF", 0.14), "c_signal_ink": signal_ink,
+        "c_signal_hover": mix(signal, "#FFFFFF", 0.14), "c_signal_ink": signal_ink, "c_signal_text": signal_text,
         "c_ondark": mix(ink, "#FFFFFF", 0.78),
     }
 

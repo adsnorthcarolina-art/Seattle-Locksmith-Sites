@@ -17,7 +17,7 @@ from build import PALETTES, PRODUCTS  # noqa: E402
 
 domain = sys.argv[1]
 loc = next(l for l in json.loads((ROOT / "data" / "locations.json").read_text()) if l["domain"] == domain)
-ink, signal, signal_ink, paper = PALETTES[loc.get("palette", 0) % len(PALETTES)]
+ink, signal, signal_ink, paper = PALETTES[loc.get("palette", 0) % len(PALETTES)][:4]
 out = ROOT / "assets" / domain / "img"
 (out / "gallery").mkdir(parents=True, exist_ok=True)
 (out / "products").mkdir(parents=True, exist_ok=True)
