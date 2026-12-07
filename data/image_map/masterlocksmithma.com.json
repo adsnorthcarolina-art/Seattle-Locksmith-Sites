@@ -19,18 +19,18 @@
   "ignition-repair": "g4.jpg",
   "broken-key-extraction": "g2.jpg",
   "lock-rekeying": "g25.jpg",
-  "deadbolt-lock-installation": "g7.jpg",
-  "smart-lock-installation": "g42.jpg",
-  "commercial-locksmith-access-control": "g10.jpg",
-  "safe-opening": "g36.jpg",
+  "deadbolt-lock-installation": "i_deadbolt.jpg",
+  "smart-lock-installation": "i_smart.jpg",
+  "commercial-locksmith-access-control": "i_access.jpg",
+  "safe-opening": "i_safe.jpg",
   "key-duplication": "g24.jpg",
   "house-lockout-service": "g26.jpg",
-  "commercial-lockout-service": "g18.jpg",
+  "commercial-lockout-service": "i_store.jpg",
   "spare-car-key": "g16.jpg",
   "car-door-lock-repair": "g9.jpg",
-  "lock-repair": "g35.jpg",
+  "lock-repair": "g7.jpg",
   "high-security-locks": "g17.jpg",
   "master-key-systems": "g8.jpg",
-  "panic-bar-installation": "g13.jpg"
+  "panic-bar-installation": "i_panic.jpg"
  }
 }
