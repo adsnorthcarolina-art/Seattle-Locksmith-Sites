@@ -103,6 +103,7 @@ PALETTES = [
     ("#0E2F36", "#12DCE4", "#0E2F36", "#EEF9FA"),  # dark teal + cyan (Seattle Locksmith GBP logo)
     ("#26292D", "#F9A12B", "#1E1F21", "#F6F4F1"),  # charcoal + Speedy orange (Speedy Locksmith GBP logo)
     ("#004E64", "#00A6D0", "#00222C", "#EEF7FA"),  # deep teal + cyan (Car Key Locksmith Boston logo)
+    ("#1D1F22", "#CF2233", "#FFFFFF", "#F5F5F5"),  # black + accessible red (Boston Locksmith Service logo; AA contrast with white)
 ]
 
 
@@ -754,7 +755,9 @@ def rating_blocks(loc):
         "trust_license_li": trust_license_li(loc),
         "hero_badge": f'<p class="rating badge">{label}Licensed &amp; insured · Since {since}</p>',
         "trust_rating_li": f'<li><span class="ico">{ICONS["star"]}</span><div><b>{owned or "Local"} business</b><span>Based in {loc["city"]}, since {since}</span></div></li>',
-        "footer_rating_li": f'<li>{owned} business</li>' if owned else "",
+        "footer_rating_li": (f'<li>{owned} business</li>' if owned else "") + (
+            f'<li><a href="{REVIEWS["write_url"]}" target="_blank" rel="noopener">Review us on Google</a></li>'
+            if "/review" in REVIEWS.get("write_url", "") else ""),
     }
 
 
