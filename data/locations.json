@@ -1270,5 +1270,166 @@
         1200
       ]
     ]
+  },
+  {
+    "domain": "carkeylocksmithma.com",
+    "county": "Suffolk County",
+    "region_place": "Greater Boston",
+    "blog": [
+      "how-much-does-a-locksmith-cost",
+      "how-to-spot-a-locksmith-scam",
+      "locked-out-what-not-to-do",
+      "lost-car-keys-what-to-do",
+      "rekey-vs-replace-locks"
+    ],
+    "business": "Car Key Locksmith",
+    "city": "Boston",
+    "state": "Massachusetts",
+    "st": "MA",
+    "zip": "02126",
+    "street": "",
+    "phone": "857-290-5109",
+    "email": "carkeylocksmithma@gmail.com",
+    "since": "2021",
+    "palette": 15,
+    "gtm": "",
+    "maps": {
+      "google": "https://maps.google.com/?cid=8337121677192448339"
+    },
+    "maps_embed": "",
+    "neighborhoods": [
+      "Mattapan",
+      "Dorchester",
+      "Hyde Park",
+      "Roslindale",
+      "Roxbury",
+      "Jamaica Plain",
+      "West Roxbury",
+      "Mission Hill",
+      "South Boston",
+      "South End",
+      "Back Bay",
+      "Beacon Hill",
+      "Downtown",
+      "North End",
+      "West End",
+      "Chinatown",
+      "Bay Village",
+      "Fenway-Kenmore",
+      "Seaport District",
+      "Allston",
+      "Brighton",
+      "Charlestown",
+      "East Boston",
+      "Leather District"
+    ],
+    "nearby": [
+      "Cambridge",
+      "Somerville",
+      "Brookline",
+      "Milton",
+      "Quincy",
+      "Newton",
+      "Dedham",
+      "Chelsea",
+      "Revere",
+      "Everett"
+    ],
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=61579735529749",
+      "x": "https://x.com/carkeylocksmitm",
+      "instagram": "https://www.instagram.com/carkeylocksmithma/",
+      "tiktok": "https://www.tiktok.com/@carkeylocksmithboston"
+    },
+    "place_id": "",
+    "cid": "8337121677192448339",
+    "sms": "857-290-5109",
+    "whatsapp": "",
+    "nicknames": [
+      "Beantown",
+      "the Hub",
+      "the City on a Hill"
+    ],
+    "area_code": "617",
+    "region_terms": [
+      "Greater Boston",
+      "Suffolk County",
+      "Massachusetts Bay",
+      "New England"
+    ],
+    "airport": "BOS",
+    "form_backend": "web3forms",
+    "web3forms_key": "70f90148-447c-40e6-9aa0-c8a87b435cf6",
+    "theme": "b",
+    "subnav": true,
+    "geo": [
+      42.2725,
+      -71.0905
+    ],
+    "gallery": [
+      [
+        "g16.jpg",
+        "Key fobs and remotes {{business}} stocks for {{city}} drivers",
+        909,
+        1000
+      ],
+      [
+        "g4.jpg",
+        "Front door lock serviced in {{city}}",
+        960,
+        720
+      ],
+      [
+        "g7.jpg",
+        "Smart key replaced for a {{city}} driver",
+        522,
+        1000
+      ],
+      [
+        "g10.jpg",
+        "Deadbolt and knob set installed at a {{city}} home",
+        750,
+        1000
+      ],
+      [
+        "g39.jpg",
+        "Key fob programmed on site in {{city}}",
+        586,
+        1000
+      ],
+      [
+        "g5.jpg",
+        "Key programming equipment used by {{business}}",
+        757,
+        1000
+      ],
+      [
+        "g43.jpg",
+        "Proximity key programmed in {{city}}",
+        562,
+        1000
+      ],
+      [
+        "g17.jpg",
+        "Spare key fobs made by {{business}}",
+        562,
+        1000
+      ],
+      [
+        "g2.jpg",
+        "Car keys cut and duplicated in {{city}}",
+        562,
+        1000
+      ]
+    ],
+    "hours": {
+      "opens": "07:00",
+      "closes": "23:00"
+    },
+    "alt_names": [
+      "Car Key Locksmith Boston",
+      "Car Key Locksmith MA",
+      "Car Key Locksmith LLC"
+    ]
   }
 ]
