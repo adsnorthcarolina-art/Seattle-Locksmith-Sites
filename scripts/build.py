@@ -104,6 +104,7 @@ PALETTES = [
     ("#26292D", "#F9A12B", "#1E1F21", "#F6F4F1"),  # charcoal + Speedy orange (Speedy Locksmith GBP logo)
     ("#00303E", "#00A6D0", "#00222C", "#EEF7FA", "#007D9E"),  # deep teal + cyan (Car Key Locksmith Boston logo; ink darkened for footer contrast)
     ("#1B2A12", "#6DB33F", "#12200B", "#F3F6EE"),  # dark green + logo green (Master Locksmith Boston logo)
+    ("#1D1F22", "#CF2233", "#FFFFFF", "#F5F5F5"),  # charcoal + accessible red (Boston Locksmith Service logo)
 ]
 
 

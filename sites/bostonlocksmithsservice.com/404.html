@@ -24,7 +24,10 @@
 <link rel="apple-touch-icon" href="/img/icon-192.png?v=2548b07d">
 
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(){var c=null;try{c=localStorage.getItem('cc')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='1'?'granted':'denied',functionality_storage:'granted',security_storage:'granted'});window.__cc=c})();</script>
-
+<!-- Google Tag Manager (deferred until first interaction or 5 s, keeps it off the LCP path) -->
+<script>window.__hasGTM=true;window.dataLayer=window.dataLayer||[];(function(w,d,i){var done=false;function go(){if(done)return;done=true;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(j)}
+['scroll','touchstart','mousemove','keydown','click'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});w.addEventListener('load',function(){setTimeout(go,5000)})})(window,document,'GTM-56JBD9MK');</script>
+<!-- End Google Tag Manager -->
 
 <link rel="preload" href="/fonts/barlowcondensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,8 +40,8 @@
 @font-face{font-family:"Barlow Fallback";src:local("Arial"),local("Helvetica");size-adjust:96%;ascent-override:95%;descent-override:22%;line-gap-override:0%}
 @font-face{font-family:"Barlow Condensed Fallback";src:local("Arial Narrow"),local("Arial"),local("Helvetica");size-adjust:82%;ascent-override:100%;descent-override:22%;line-gap-override:0%}
 :root{
-  --ink:#26282B;--ink2:#35373A;--ink3:#494A4D;--steel:#56575A;--mist:#979899;--panel:#E7E7E7;--paper:#F5F5F5;--white:#fff;
-  --signal:#E63946;--signal-hover:#EA5560;--signal-ink:#FFFFFF;--ondark:#CFD0D0;--measure:64ch;
+  --ink:#1D1F22;--ink2:#2D2F31;--ink3:#414345;--steel:#4F5053;--mist:#939395;--panel:#E6E6E6;--paper:#F5F5F5;--white:#fff;--signal-text:#CF2233;
+  --signal:#CF2233;--signal-hover:#D64150;--signal-ink:#FFFFFF;--ondark:#CDCECE;--measure:64ch;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -215,7 +218,7 @@ footer .legal{border-top:1px solid var(--ink3);padding-top:1rem;display:flex;fle
 .hero.photo .door{display:none}
 .hero.photo .wrap{padding-bottom:3.5rem}
 /* --- ratings / reviews --- */
-.stars{color:var(--signal);letter-spacing:.05em;font-size:1.05em;-webkit-text-stroke:.6px var(--ink2);paint-order:stroke fill}
+.stars{color:var(--signal-text);letter-spacing:.05em;font-size:1.05em;-webkit-text-stroke:.6px var(--ink2);paint-order:stroke fill}
 .rating{font-weight:500}
 .rating a{color:inherit}
 .rating.badge{display:inline-flex;align-items:center;gap:.45rem;background:color-mix(in srgb,var(--white) 10%,transparent);border:1px solid color-mix(in srgb,var(--white) 25%,transparent);border-radius:999px;padding:.35rem .9rem;margin:0 0 1.2rem;font-size:.95rem;color:var(--white)}
@@ -394,7 +397,7 @@ footer .cols>div:nth-child(2) li{break-inside:avoid}
 .theme-b .hero.photo .wrap>*{max-width:46rem}
 .theme-b .hero h1{font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1.05;max-width:18ch}
 .theme-b .hero .lede{font-size:1.2rem;margin:1.25rem auto 1.75rem}
-.theme-b .hero .bignum{align-items:center;border-radius:999px;padding:.75rem 2rem .7rem;background:var(--white);border:0;color:var(--signal);box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.theme-b .hero .bignum{align-items:center;border-radius:999px;padding:.75rem 2rem .7rem;background:var(--white);border:0;color:var(--signal-text);box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
 .theme-b .hero .bignum span{color:var(--steel)}
 .theme-b .hero .cta-row{justify-content:center}
 .theme-b .hero .facts{justify-content:center;gap:.5rem .75rem}
@@ -436,7 +439,7 @@ footer .cols>div:nth-child(2) li{break-inside:avoid}
 .theme-b .seam+.seam{background:var(--paper)}
 .theme-b footer{background:color-mix(in srgb,var(--ink) 92%,black)}
 .theme-b .sticky{background:var(--white);border-top:1px solid var(--panel)}
-.theme-b .sticky .sms{color:var(--signal)}
+.theme-b .sticky .sms{color:var(--signal-text);border-color:var(--signal-text)}
 .lead.book{max-width:38rem}
 .lead .two-up{display:grid;gap:.9rem;grid-template-columns:1fr 1fr}
 @media (max-width:520px){.lead .two-up{grid-template-columns:1fr}}
@@ -518,7 +521,7 @@ footer .legal a{color:inherit}
 </head>
 <body class="theme-b">
 <div class="progress" aria-hidden="true"></div>
-
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-56JBD9MK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Boston Locksmith Service home">
@@ -612,7 +615,8 @@ footer .legal a{color:inherit}
           <li><a href="mailto:bostonlocksmithservicema@gmail.com">bostonlocksmithservicema@gmail.com</a></li>
           <li>Open 24 hours, 7 days a week</li>
           <li>Licensed &amp; insured · Serving Boston since 2007</li>
-          <li><span class="stars">★★★★★</span> 3.7 · <a href="https://maps.google.com/?cid=11132504361684141476" target="_blank" rel="noopener">9 Google reviews</a></li>
+          <li>Veteran-owned business</li>
+          <li><a href="https://g.page/r/CaSFqwK8mX6aEAE/review" target="_blank" rel="noopener">Leave us a Google review</a></li>
         </ul>
         <h3>Follow us</h3>
         <div class="social"><a href="https://www.facebook.com/profile.php?id=61579822794253" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a><a href="https://www.instagram.com/bostonlocksmithservice" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm5-3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a><a href="https://x.com/bostonlocksmi" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 3h5l5 7 6-7h3l-7.5 8.6L21 21h-5l-5.3-7.4L4 21H1l8-9.2z"/></svg></a><a href="https://www.youtube.com/@BostonLocksmithservice-u6k" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.tiktok.com/@bostonlocksmithservice" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.5 2c.3 2.3 1.7 3.9 4 4.1v3.4c-1.5 0-2.9-.5-4-1.3v6.6a5.9 5.9 0 1 1-5.9-5.9c.3 0 .7 0 1 .1v3.5a2.5 2.5 0 1 0 1.5 2.3V2z"/></svg></a></div>
