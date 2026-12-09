@@ -547,6 +547,7 @@ def fields(loc):
         "rating": REVIEWS.get("rating", ""), "review_count": REVIEWS.get("count", ""),
         **rating_blocks(loc),
         "google_url": REVIEWS.get("google_url", "#"), "write_review_url": REVIEWS.get("write_url", "#"),
+        "review_link_li": ('\n          <li><a href="%s" target="_blank" rel="noopener">Leave us a Google review</a></li>' % REVIEWS["write_url"]) if "g.page/r/" in REVIEWS.get("write_url", "") else "",
         "review_schema": review_schema(),
         "_hoods": hoods, "_nearby": nearby,
         "nicknames": joined(loc.get("nicknames") or []), "area_code": loc.get("area_code", ""),
