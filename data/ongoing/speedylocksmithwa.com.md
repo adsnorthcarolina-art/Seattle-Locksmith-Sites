@@ -49,3 +49,7 @@ After Dec 13: propose the next 4-week package to the user for approval.
 ## Verified facts
 - Nov 16: WA L&I SPEEDLL761BT – Construction Contractor, Active, specialty "Locks, Security and Alarm Equipment", 02/05/2024–03/02/2028. Bonds: Western Surety $30,000 + American Contractors Indemnity $12,000. Insurance: Hiscox $1,000,000, valid until 02/25/2027 (re-check then). Owner Dudi Lankry, UBI 605 384 365. "Licensed and insured" claim is OK.
 - Seen Nov 16 (not acted on): Google Ads account has a paused, disapproved search ad ("See Us in Renton", typos "Serviec", "Quality Video") – user decision. Old Google snippet of the FB page still says 24/7 (page itself is fixed; snippet will refresh).
+
+## Missed runs (no computer/browser connected)
+Nov 16 (partly done), Nov 22, Nov 23, Nov 29, Nov 30, Dec 6, Dec 7, Dec 13 – posts for Nov 29 / Dec 6 / Dec 13 never published; Nov 22 only on GBP (pre-scheduled). Reviews not checked since Nov 16.
+Dec 13: proposed next package to user (pending approval) – Dec 20 car lockout ($65), Dec 27 deadbolt/high-security ($65/$145), Jan 3 broken key extraction ($35), Jan 10 key fob ($85) + "before/after" reel idea. Recommended: pre-schedule all posts in GBP + Meta Business Suite in one connected session.
