@@ -24,6 +24,7 @@ FORM = (T / "form.html").read_text()
 BOOK_FORM = (T / "book-form.html").read_text()
 LOCATIONS = json.loads((ROOT / "data" / "locations.json").read_text())
 PRODUCTS = json.loads((ROOT / "data" / "products.json").read_text())
+BASE_PRODUCTS = PRODUCTS  # shared list; a location may override "from" prices with loc["prices"] = {slug: price}
 PRODUCT_TPL = (T / "product.html").read_text()
 REVIEWS_FILE = ROOT / "data" / "reviews.json"
 REVIEWS = json.loads(REVIEWS_FILE.read_text()) if REVIEWS_FILE.exists() else {"rating": "", "count": "", "reviews": []}
@@ -106,6 +107,7 @@ PALETTES = [
     ("#1B2A12", "#6DB33F", "#12200B", "#F3F6EE"),  # dark green + logo green (Master Locksmith Boston logo)
     ("#1D1F22", "#CF2233", "#FFFFFF", "#F5F5F5"),  # charcoal + accessible red (Boston Locksmith Service logo)
     ("#12233F", "#F2A900", "#12233F", "#F5F4EF"),  # navy + crown gold (Charlotte Locksmith, Queen City colors)
+    ("#2B2B2E", "#D93A26", "#FFFFFF", "#F6F4F3"),  # charcoal + crown red (Queen City Locksmith logo)
 ]
 
 
@@ -769,7 +771,8 @@ DEFAULT_REVIEWS = REVIEWS
 
 def select_site_assets(loc):
     """Per-site overrides: assets/<domain>/img/, data/reviews/<domain>.json, loc['gallery'], loc['blog']."""
-    global IMG_DIR, REVIEWS, GALLERY, POSTS
+    global IMG_DIR, REVIEWS, GALLERY, POSTS, PRODUCTS
+    PRODUCTS = [dict(q, price=loc["prices"].get(q["slug"], q["price"])) for q in BASE_PRODUCTS] if loc.get("prices") else BASE_PRODUCTS
     d = loc["domain"]
     site_img = ROOT / "assets" / d / "img"
     IMG_DIR = site_img if site_img.exists() else DEFAULT_IMG_DIR
