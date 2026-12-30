@@ -1726,6 +1726,7 @@
   "web3forms_key": "70f90148-447c-40e6-9aa0-c8a87b435cf6",
   "subnav": true,
   "owned": "Veteran-owned",
+  "no_license_claim": true,
   "geo": [
    35.2106,
    -80.8617

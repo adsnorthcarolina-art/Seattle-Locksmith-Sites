@@ -893,6 +893,26 @@ def refit_meta(site_dir):
         fp.write_text(t)
 
 
+LICENSE_RULES = [
+    (r"Are you a licensed locksmith serving", "Are you an insured locksmith serving"),
+    (r"Are you licensed and insured\?", "Are you insured?"),
+    (r"Licensed (?:&amp;|&|and) insured", "Insured"),
+    (r"licensed (?:&amp;|&|and) insured", "insured"),
+    (r"a licensed local locksmith", "a local locksmith"),
+]
+
+
+def strip_license_claims(site_dir):
+    """Sites with "no_license_claim": true (owner asked not to state a license) say "insured" only."""
+    for fp in site_dir.rglob("*.html"):
+        t = fp.read_text()
+        n = t
+        for pat, rep in LICENSE_RULES:
+            n = re.sub(pat, rep, n)
+        if n != t:
+            fp.write_text(n)
+
+
 def build_site(loc, today):
     STRICT_TITLES[loc["domain"]] = bool(loc.get("strict_titles"))
     select_site_assets(loc)
@@ -948,6 +968,8 @@ def build_site(loc, today):
         if slug not in ("thank-you", "404"):
             urls.append(path)
     hours.apply(d, loc.get("hours"))
+    if loc.get("no_license_claim"):
+        strip_license_claims(d)
     if loc.get("strict_titles"):
         refit_meta(d)
     fit_titles(d, f)
