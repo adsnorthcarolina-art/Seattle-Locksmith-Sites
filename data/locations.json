@@ -1626,5 +1626,120 @@
    "Master Locksmith MA",
    "Master Locksmith of Boston"
   ]
+ },
+ {
+  "domain": "charlotte-locksmith.com",
+  "county": "Mecklenburg County",
+  "region_place": "Charlotte metro area",
+  "blog": [
+   "how-much-does-a-locksmith-cost",
+   "how-to-spot-a-locksmith-scam",
+   "locked-out-what-not-to-do",
+   "lost-car-keys-what-to-do",
+   "rekey-vs-replace-locks"
+  ],
+  "business": "Charlotte Locksmith",
+  "city": "Charlotte",
+  "state": "North Carolina",
+  "st": "NC",
+  "zip": "28203",
+  "street": "307 W Tremont Ave, Suite 200",
+  "phone": "704-831-7661",
+  "email": "aanclockandkeyguy@gmail.com",
+  "since": "2020",
+  "palette": 18,
+  "gtm": "",
+  "hours": {
+   "opens": "06:00",
+   "closes": "21:00"
+  },
+  "maps": {
+   "google": "https://maps.google.com/?cid=13289852394334583756"
+  },
+  "maps_embed": "",
+  "neighborhoods": [
+   "South End",
+   "Uptown",
+   "Dilworth",
+   "Wilmore",
+   "Sedgefield",
+   "Myers Park",
+   "Elizabeth",
+   "Plaza Midwood",
+   "NoDa",
+   "Wesley Heights",
+   "Cherry",
+   "Eastover",
+   "Cotswold",
+   "Madison Park",
+   "Montford",
+   "SouthPark",
+   "Starmount",
+   "Steele Creek",
+   "Ballantyne",
+   "University City",
+   "Oakhurst",
+   "Chantilly"
+  ],
+  "nearby": [
+   "Matthews",
+   "Mint Hill",
+   "Pineville",
+   "Huntersville",
+   "Concord",
+   "Gastonia",
+   "Belmont",
+   "Monroe",
+   "Kannapolis",
+   "Mooresville",
+   "Davidson",
+   "Cornelius",
+   "Harrisburg",
+   "Indian Trail",
+   "Stallings",
+   "Waxhaw",
+   "Mount Holly",
+   "Fort Mill",
+   "Rock Hill"
+  ],
+  "nearby_st": {
+   "Fort Mill": "SC",
+   "Rock Hill": "SC"
+  },
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=61583547099120",
+   "instagram": "https://www.instagram.com/aa_nc_lockkey",
+   "x": "https://x.com/aanclockandke",
+   "youtube": "https://www.youtube.com/@aanclockkeyguy4553",
+   "tiktok": "https://www.tiktok.com/@aanclockkeyguy"
+  },
+  "place_id": "ChIJYwqpEyufVogRzPuvCVcKb7g",
+  "cid": "13289852394334583756",
+  "sms": "704-831-7661",
+  "whatsapp": "",
+  "nicknames": [
+   "the Queen City",
+   "the QC"
+  ],
+  "area_code": "704",
+  "region_terms": [
+   "Charlotte metro",
+   "Mecklenburg County",
+   "the Piedmont",
+   "Lake Norman"
+  ],
+  "airport": "CLT",
+  "form_backend": "web3forms",
+  "web3forms_key": "70f90148-447c-40e6-9aa0-c8a87b435cf6",
+  "subnav": true,
+  "owned": "Veteran-owned",
+  "geo": [
+   35.2106,
+   -80.8617
+  ],
+  "alt_names": [
+   "Charlotte Locksmith NC",
+   "Charlotte Mobile Locksmith"
+  ]
  }
 ]

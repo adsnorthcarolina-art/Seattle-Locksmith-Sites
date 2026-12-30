@@ -105,6 +105,7 @@ PALETTES = [
     ("#00303E", "#00A6D0", "#00222C", "#EEF7FA", "#007D9E"),  # deep teal + cyan (Car Key Locksmith Boston logo; ink darkened for footer contrast)
     ("#1B2A12", "#6DB33F", "#12200B", "#F3F6EE"),  # dark green + logo green (Master Locksmith Boston logo)
     ("#1D1F22", "#CF2233", "#FFFFFF", "#F5F5F5"),  # charcoal + accessible red (Boston Locksmith Service logo)
+    ("#12233F", "#F2A900", "#12233F", "#F5F4EF"),  # navy + crown gold (Charlotte Locksmith, Queen City colors)
 ]
 
 
@@ -454,8 +455,9 @@ def render_area(name, kind, f):
         nearby_links = "".join(f'<li><a href="/{area_slug(h)}/">{htmlmod.escape(h)}</a></li>' for h in hoods[:10])
         nearby_title = f"Other {f['city']} neighborhoods we cover"
     else:
-        where = f"{name}, {f['st']}"
-        intro = (f"{f['business']} is a mobile locksmith based in {f['city']} that also serves {name}, {f['st']}. The van carries everything needed to "
+        a_st = (f.get("_nearby_st") or {}).get(name, f['st'])  # nearby city across the state line
+        where = f"{name}, {a_st}"
+        intro = (f"{f['business']} is a mobile locksmith based in {f['city']} that also serves {name}, {a_st}. The van carries everything needed to "
                  f"open a door, cut and program a car key, or rekey a home on the spot, so most jobs in {name} are finished in a single visit.")
         nearby_links = "".join(f'<li><a href="/{area_slug(c)}/">{htmlmod.escape(c)}</a></li>' for c in cities[:10])
         nearby_title = "Nearby cities we also serve"
@@ -550,7 +552,7 @@ def fields(loc):
         "google_url": REVIEWS.get("google_url", "#"), "write_review_url": REVIEWS.get("write_url", "#"),
         "review_link_li": ('\n          <li><a href="%s" target="_blank" rel="noopener">Leave us a Google review</a></li>' % REVIEWS["write_url"]) if "g.page/r/" in REVIEWS.get("write_url", "") else "",
         "review_schema": review_schema(),
-        "_hoods": hoods, "_nearby": nearby,
+        "_hoods": hoods, "_nearby": nearby, "_nearby_st": loc.get("nearby_st") or {},
         "nicknames": joined(loc.get("nicknames") or []), "area_code": loc.get("area_code", ""),
         "region_terms": joined(loc.get("region_terms") or []), "airport": loc.get("airport", ""),
         "alt_names_schema": "".join(f',"{htmlmod.escape(n.replace("the ", ""), quote=True)}"' for n in (loc.get("nicknames") or [])),
