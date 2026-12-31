@@ -114,10 +114,6 @@
    ", with no damage"
   ],
   [
-   "reach most ([^.]{0,200}?) within the hour and open",
-   "come to \\1 and open"
-  ],
-  [
    "a technician is usually 20 to 40 minutes away",
    "the technician gives you an arrival time when you call"
   ],
@@ -141,5 +137,207 @@
    "plus 20 to 40 minutes travel inside Charlotte",
    "plus travel time"
   ]
- ]
+ ],
+ "products": {
+  "emergency-lockout-service": {
+   "desc": "Emergency Lockout Service by {{business}} in {{cityst}}. Locked out of the car, the house or the shop? Call and the technician tells you when he can be there. We open the lock with picks and bypass tools, so the door and the lock stay intact. Regular hours are 6 AM to 9 PM, and we still take emergency calls after that. Price confirmed before any work.",
+   "bullets": [
+    "Cars, houses, apartments, offices and storefronts",
+    "Opened with picks and bypass tools, not a drill",
+    "Emergency calls taken after 9 PM",
+    "ID and proof of ownership checked before entry",
+    "Price confirmed before the work starts"
+   ]
+  },
+  "car-lockout-service": {
+   "desc": "Car Lockout Service by {{business}} in {{cityst}}. Keys locked in the car or in the trunk? Our mobile locksmith comes to the driveway, parking deck or roadside and opens the door with wedge and reach tools made for the job, without scratching paint or bending the frame. If the key is lost, a new one can be cut on the same visit.",
+   "bullets": [
+    "Keys locked in the car, trunk or glovebox",
+    "Wedge and reach tools, no slim jim damage",
+    "Parking decks, driveways and roadside",
+    "Lost key? A new one cut on the same visit",
+    "Price confirmed before the work starts"
+   ]
+  },
+  "car-key-replacement": {
+   "desc": "Car Key Replacement by {{business}} in {{cityst}}. Lost the only key, or it stopped working? We cut a new key from the vehicle's key code or the lock and program it to the car where it is parked, so there is no tow and no dealer appointment. The key cutting machine and programming equipment ride in the van.",
+   "bullets": [
+    "All keys lost, or one key broken or worn out",
+    "Transponder, remote-head, flip and smart keys",
+    "Cut and programmed where the car is parked",
+    "Old lost keys can be erased from the car",
+    "Photo ID and registration required"
+   ]
+  },
+  "key-fob-programming": {
+   "desc": "Key Fob & Transponder Programming by {{business}} in {{cityst}}. Bought a fob that will not start the car, or the remote stopped locking the doors? We program fobs, transponder keys and push-to-start smart keys through the car's diagnostic port, at your home, office or wherever the car is.",
+   "bullets": [
+    "Push-to-start smart keys and proximity fobs",
+    "Transponder chips and remote-head keys",
+    "Remotes that stopped locking or unlocking",
+    "Programmed through the diagnostic port on site",
+    "We tell you first if a fob you bought will not work"
+   ]
+  },
+  "ignition-repair": {
+   "desc": "Ignition Repair & Replacement by {{business}} in {{cityst}}. Key will not turn, is stuck in the ignition, or turns without starting the car? We remove the ignition lock cylinder, repair or replace it, and key the new one to your existing key, so the same key still opens the doors. Done where the car is parked.",
+   "bullets": [
+    "Key stuck or will not turn in the ignition",
+    "Worn wafers and jammed ignition cylinders",
+    "New cylinder keyed to your existing key",
+    "Broken key removed from the ignition",
+    "Done at the curb, no tow"
+   ]
+  },
+  "broken-key-extraction": {
+   "desc": "Broken Key Extraction by {{business}} in {{cityst}}. Key snapped off in the door, the deadbolt or the ignition? Do not push the rest in. We pull the broken piece with extraction tools, check that the lock still works, and cut a new key from the two halves on the van.",
+   "bullets": [
+    "Keys broken in doors, deadbolts and ignitions",
+    "Extraction tools, lock left intact",
+    "New key cut from the broken pieces",
+    "Lock checked and lubricated afterwards",
+    "Car, home and business locks"
+   ]
+  },
+  "lock-rekeying": {
+   "desc": "Lock Rekeying by {{business}} in {{cityst}}. Just bought a house, changed tenants, or lost track of who has a key? Rekeying changes the pins inside the locks you already have, so every old key stops working. We can set all the doors to one new key in a single visit, without buying new hardware.",
+   "bullets": [
+    "New homeowners and landlords between tenants",
+    "Every old key stops working",
+    "All doors on one key where the locks allow it",
+    "New keys cut on the van",
+    "Costs less than replacing the locks"
+   ]
+  },
+  "deadbolt-lock-installation": {
+   "desc": "Deadbolt & Lock Installation by {{business}} in {{cityst}}. Need a deadbolt on a door that never had one, or new knobs and levers that match? We drill and fit the door properly, reinforce the strike plate with long screws into the frame, and key the new locks to your existing key when the brands match.",
+   "bullets": [
+    "Deadbolts, knobs, levers and handlesets",
+    "Fresh installs on doors with no lock prep",
+    "Strike plate reinforced into the door frame",
+    "Keyed to your existing key when possible",
+    "Hardware you bought or hardware we supply"
+   ]
+  },
+  "smart-lock-installation": {
+   "desc": "Smart Lock Installation by {{business}} in {{cityst}}. Want a keypad or phone-controlled lock on the front door? We install keypad deadbolts and Wi-Fi smart locks, adjust the door so the bolt throws freely, set up the codes with you, and leave you with a working key as backup.",
+   "bullets": [
+    "Keypad deadbolts and Wi-Fi smart locks",
+    "Door and latch adjusted so the bolt throws freely",
+    "User codes set up before we leave",
+    "Backup key supplied and tested",
+    "Homes, rentals and offices"
+   ]
+  },
+  "commercial-locksmith-access-control": {
+   "desc": "Commercial Locksmith & Access Control by {{business}} in {{cityst}}. From a single office door to a whole storefront: keypad lever locks, rekeys when staff change, storefront door locks, and mailbox and cabinet locks. We work around your opening hours so the doors are never left unsecured.",
+   "bullets": [
+    "Keypad and push-button lever locks",
+    "Rekeying after staff or tenant changes",
+    "Storefront and aluminum door locks",
+    "Mailbox, cabinet and desk locks",
+    "Scheduled around business hours"
+   ]
+  },
+  "safe-opening": {
+   "desc": "Safe Opening & Safe Lockout by {{business}} in {{cityst}}. Forgot the combination, lost the key, or the keypad died? We open home, office and gun safes, starting with the methods that keep the safe usable, and can replace a failed dial or electronic lock afterwards.",
+   "bullets": [
+    "Home, office and gun safes",
+    "Forgotten combinations and lost keys",
+    "Dead keypads and failed electronic locks",
+    "Non-destructive methods tried first",
+    "Safe lock replaced or combination changed"
+   ]
+  },
+  "key-duplication": {
+   "desc": "Key Duplication & Cutting by {{business}} in {{cityst}}. Need spare house keys, a copy of an office key, or a key that a hardware store could not cut? We cut keys on a professional machine in the van and test each copy in the lock before we leave.",
+   "bullets": [
+    "House, office, padlock and mailbox keys",
+    "Keys cut by code when the original is worn",
+    "Each copy tested in the lock",
+    "Several copies cut on one visit",
+    "Do-not-duplicate keys with authorization"
+   ]
+  },
+  "house-lockout-service": {
+   "desc": "House Lockout Service by {{business}} in {{cityst}}. Locked out of the house, apartment or condo? We open knob locks, deadbolts and keypad locks without damage in most cases, check ID or proof that you live there, and can rekey the lock on the spot if the keys are gone for good.",
+   "bullets": [
+    "Houses, apartments, condos and townhomes",
+    "Knob locks, deadbolts and keypad locks",
+    "Picked or bypassed whenever the lock allows",
+    "Proof of residence checked",
+    "Rekey on the spot if the keys are lost"
+   ]
+  },
+  "commercial-lockout-service": {
+   "desc": "Commercial Lockout Service by {{business}} in {{cityst}}. Cannot open the shop, the office or the stock room? We open storefront, office and interior doors, file cabinets and mailboxes, confirm you are authorized to enter, and repair or rekey the lock if that is what caused the lockout.",
+   "bullets": [
+    "Storefronts, offices and stock rooms",
+    "File cabinets, desks and mailboxes",
+    "Authorization confirmed before entry",
+    "Lock repaired if it caused the lockout",
+    "Rekey available when a key is missing"
+   ]
+  },
+  "spare-car-key": {
+   "desc": "Spare Car Key Duplication by {{business}} in {{cityst}}. One working key is one lost key away from a much bigger bill. We copy your existing car key, including the chip, and test that the spare starts the car and works the doors before we leave.",
+   "bullets": [
+    "Copies made from your working key",
+    "Transponder chip cloned or programmed",
+    "Remote buttons tested on the car",
+    "Costs far less than replacing a lost key",
+    "Done at your home or workplace"
+   ]
+  },
+  "car-door-lock-repair": {
+   "desc": "Car Door & Trunk Lock Repair by {{business}} in {{cityst}}. Key goes in but will not turn, or the door only opens with the remote? We repair or replace worn door and trunk lock cylinders and key them to your existing key, so one key still does everything.",
+   "bullets": [
+    "Door locks that stick or will not turn",
+    "Trunk locks and damaged lock cylinders",
+    "Locks damaged by a break-in attempt",
+    "Replacement cylinder keyed to your key",
+    "Tested with the key and the remote"
+   ]
+  },
+  "lock-repair": {
+   "desc": "Lock Repair by {{business}} in {{cityst}}. Sticking latch, loose handle, or a deadbolt that will not throw? Most locks can be repaired instead of replaced. We fix latches, knobs, levers and deadbolts and adjust the door and strike plate so the lock closes without forcing it.",
+   "bullets": [
+    "Sticking, loose and misaligned locks",
+    "Latches, knobs, levers and deadbolts",
+    "Door and strike plate adjusted",
+    "Repair first, replacement only if needed",
+    "Older and antique hardware"
+   ]
+  },
+  "high-security-locks": {
+   "desc": "High-Security Lock Installation by {{business}} in {{cityst}}. Want a lock that resists picking, bumping and drilling, with keys that cannot be copied at a kiosk? We install high-security deadbolts and cylinders and register the keys so only you can order copies. The price depends on the hardware you choose.",
+   "bullets": [
+    "Pick-, bump- and drill-resistant cylinders",
+    "Restricted keys that cannot be copied freely",
+    "Front doors, offices and storage rooms",
+    "Fitted into existing door prep where possible",
+    "Hardware options quoted before the visit"
+   ]
+  },
+  "master-key-systems": {
+   "desc": "Master Key Systems by {{business}} in {{cityst}}. One key for the owner or manager, separate keys for each tenant, employee or room. We plan the key levels with you, rekey the locks to match, stamp the keys and leave a written record of which key opens what.",
+   "bullets": [
+    "Offices, rental properties and small buildings",
+    "Owner key that opens every door",
+    "Separate keys per tenant, employee or room",
+    "Keys stamped and recorded",
+    "Can be expanded when you add doors"
+   ]
+  },
+  "panic-bar-installation": {
+   "desc": "Panic Bar & Exit Device Installation by {{business}} in {{cityst}}. Exit doors in shops, restaurants and offices need to open with one push. We install and repair panic bars and exit devices, add outside trim or a key cylinder, and check that the door latches every time it closes.",
+   "bullets": [
+    "Panic bars and exit devices on exit doors",
+    "Outside lever or key cylinder added",
+    "Repairs to bars that stick or do not latch",
+    "Door closer adjusted at the same visit",
+    "Shops, restaurants, offices and warehouses"
+   ]
+  }
+ }
 }

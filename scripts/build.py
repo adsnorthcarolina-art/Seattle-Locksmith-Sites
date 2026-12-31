@@ -777,6 +777,13 @@ def select_site_assets(loc):
     global IMG_DIR, REVIEWS, GALLERY, POSTS, PRODUCTS
     PRODUCTS = [dict(q, price=loc["prices"].get(q["slug"], q["price"])) for q in BASE_PRODUCTS] if loc.get("prices") else BASE_PRODUCTS
     d = loc["domain"]
+    own = site_content(d).get("products") or {}  # site-specific service copy: {slug: {"desc": ..., "bullets": [...]}}
+    if own:
+        unknown = set(own) - {q["slug"] for q in BASE_PRODUCTS}
+        if unknown:
+            raise SystemExit(f"{d}: site copy for unknown services {sorted(unknown)}")
+        PRODUCTS = [dict(q, **{k: v for k, v in own[q["slug"]].items() if k in ("desc", "bullets")}) if q["slug"] in own else q for q in PRODUCTS]
+    d = loc["domain"]
     site_img = ROOT / "assets" / d / "img"
     IMG_DIR = site_img if site_img.exists() else DEFAULT_IMG_DIR
     rf = ROOT / "data" / "reviews" / f"{d}.json"
@@ -902,7 +909,8 @@ def refit_meta(site_dir):
 def site_content(domain):
     """Optional per-site copy: data/content/<domain>.json
     {"area_intros": {"<area name>": "<intro paragraph>"}, "replace": [["<text in the built page>", "<site-specific text>"], ...],
-     "replace_re": [["<regular expression>", "<replacement>"], ...]}"""
+     "replace_re": [["<regular expression>", "<replacement>"], ...],
+     "products": {"<service slug>": {"desc": "<intro>", "bullets": ["...", ...]}}}"""
     fp = ROOT / "data" / "content" / f"{domain}.json"
     return json.loads(fp.read_text()) if fp.exists() else {}
 
