@@ -1,0 +1,41 @@
+{
+ "source": "Facts from the Google Business Profile (hours, service areas, services and From prices), Dec 2026",
+ "items": [
+  [
+   "What are your hours?",
+   "{{business}} is open every day from 7 AM to 11 PM, weekends included. Call {{phone}} during those hours and the dispatcher gives you an arrival time for your address."
+  ],
+  [
+   "Which areas around {{city}} do you serve?",
+   "All of {{city}}, including Uptown, SouthPark, Ballantyne, South End, Plaza Midwood, Dilworth, Myers Park and NoDa, plus Matthews, Mint Hill, Pineville, Huntersville, Concord, Belmont, Mount Holly, Cornelius, Davidson, Harrisburg, Kannapolis, Indian Trail, Stallings, Weddington, Waxhaw, Gastonia, Cramerton, Monroe and Lowell."
+  ],
+  [
+   "Do you have a shop I can visit?",
+   "No. {{business}} is a mobile locksmith: the technician drives to your car, home or business with the tools and key-cutting equipment on the van, so the work is done where you are."
+  ],
+  [
+   "How much does a lockout cost?",
+   "Car and house lockouts start from $45 and business lockouts from $55. The final price depends on the lock and the time of the call, and you are told the price before any work starts."
+  ],
+  [
+   "I lost my only car key. Can you make a new one?",
+   "Yes. We cut and program replacement car keys at your location for most makes and models, from $45, and new key fobs from $75. Have the year, make and model ready when you call {{phone}}."
+  ],
+  [
+   "Should I rekey my locks or replace them?",
+   "If the locks work well and you only want old keys to stop working, for example after moving in or losing a key, rekeying is enough and starts from $35. Replace the lock when it is worn, damaged or you want a higher-security or keypad model."
+  ],
+  [
+   "Do you work on commercial doors?",
+   "Yes. We service commercial locks from $35, set up master key systems from $95 and install or repair panic bars and exit devices from $225, for offices, shops and property managers across {{city}}."
+  ],
+  [
+   "How do I book a locksmith?",
+   "Call or text {{phone}} between 7 AM and 11 PM, or send the request form on the booking page and we call you back. For a lockout, calling is the fastest way."
+  ],
+  [
+   "How long has {{business}} been in business?",
+   "{{business}} has served {{city}} since 2016."
+  ]
+ ]
+}
