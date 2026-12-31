@@ -1,0 +1,87 @@
+{
+ "area_intros": {
+  "South End": "South End is home base for Charlotte Locksmith: our office is on West Tremont Avenue, a few blocks from the Rail Trail and the Blue Line. Most calls here are apartment and condo lockouts, fob and mailbox key problems, and car keys for drivers parked in the decks along South Boulevard.",
+  "Uptown": "Uptown is Charlotte's center city, inside the I-277 loop, and it is a short drive from our South End base. Charlotte Locksmith works in the high-rise condos, office towers and parking decks here every week: lockouts, lost car keys, office rekeys and storefront locks.",
+  "Dilworth": "Dilworth is one of Charlotte's oldest streetcar suburbs, with bungalows and older homes along East Boulevard and around Latta Park. Charlotte Locksmith rekeys and repairs the original mortise and deadbolt locks these houses still carry, and replaces them when they are past saving.",
+  "Wilmore": "Wilmore sits right next to South End, west of South Tryon Street, so it is one of the closest neighborhoods to our van. Charlotte Locksmith handles house lockouts, rekeys for new owners and renters, and car keys on the residential streets around Wilmore Park.",
+  "Sedgefield": "Sedgefield lies just south of Dilworth, between South Boulevard and Park Road, minutes from our South End base. Charlotte Locksmith serves the brick ranch homes and newer townhomes here with rekeys after a move, deadbolt upgrades and lockout service.",
+  "Myers Park": "Myers Park is known for its tree-lined Queens Road and large older homes. Charlotte Locksmith works on the solid wood doors and vintage hardware common here: careful lockout entry without damage, rekeying to one key, and high-security deadbolts where an owner wants an upgrade.",
+  "Elizabeth": "Elizabeth is the historic neighborhood east of Uptown around Independence Park and the hospital district on Elizabeth Avenue. Charlotte Locksmith serves its older homes, small apartment buildings and medical offices with lockouts, rekeys and lock repair.",
+  "Plaza Midwood": "Plaza Midwood runs along Central Avenue and The Plaza, a mix of bungalows, new apartments and busy restaurants and shops. Charlotte Locksmith is called here for car lockouts outside the bars and shops, storefront lock work, and rekeys for renters moving in.",
+  "NoDa": "NoDa, short for North Davidson, is Charlotte's arts district northeast of Uptown, with mill houses, breweries and new apartments near the Blue Line. Charlotte Locksmith covers NoDa for apartment and house lockouts, business door locks and car keys.",
+  "Wesley Heights": "Wesley Heights is a historic neighborhood just west of Uptown, close to Bank of America Stadium. Charlotte Locksmith serves its 1920s houses and newer townhomes with lockout service, rekeying and deadbolt installation, and reaches it quickly from South End.",
+  "Cherry": "Cherry is a small historic neighborhood between Midtown and Myers Park, a short drive from our base. Charlotte Locksmith helps residents here with house lockouts, rekeys when a home changes hands, and new locks for the infill homes going up on its streets.",
+  "Eastover": "Eastover is a quiet residential neighborhood off Providence Road, next to the Mint Museum on Randolph Road. Charlotte Locksmith is called to Eastover for lock rekeying, high-security deadbolts and careful, non-destructive lockout entry on older doors.",
+  "Cotswold": "Cotswold is centered on the shopping village at Randolph and Sharon Amity roads in southeast Charlotte. Charlotte Locksmith serves the ranch homes and apartments around it, plus car lockouts and key replacement in the shopping center parking lots.",
+  "Madison Park": "Madison Park is a neighborhood of mid-century brick ranch homes between Park Road and South Boulevard. Charlotte Locksmith is nearby in South End and handles rekeys for new owners, worn-out lock replacement and house and car lockouts here.",
+  "Montford": "Montford, around Montford Drive and Park Road Shopping Center, mixes restaurants and bars with quiet residential streets. Charlotte Locksmith gets car lockout and lost key calls from the Montford Drive strip, and home rekeys and lock repairs from the houses behind it.",
+  "SouthPark": "SouthPark is the business and shopping district around SouthPark Mall, with office buildings, condos and established neighborhoods. Charlotte Locksmith serves SouthPark offices with rekeys and master key systems, and drivers with lockouts and car keys in the mall and office decks.",
+  "Starmount": "Starmount is a south Charlotte neighborhood off South Boulevard near the Arrowood and Sharon Road West light rail stations. Charlotte Locksmith serves its 1960s ranch homes with rekeys, deadbolt installation and lockout service.",
+  "Steele Creek": "Steele Creek covers southwest Charlotte toward Lake Wylie and the South Carolina line, with newer subdivisions and the shopping around the outlets. Charlotte Locksmith drives out for house lockouts, new-home rekeys and car key replacement.",
+  "Ballantyne": "Ballantyne is at the southern edge of Charlotte near the South Carolina line, built around its corporate park and newer neighborhoods. Charlotte Locksmith serves Ballantyne homes and offices with lockouts, rekeys, smart lock installation and car keys.",
+  "University City": "University City is the area around UNC Charlotte in the northeast, at the end of the Blue Line. Charlotte Locksmith helps students, renters and businesses here with apartment lockouts, lost car keys and lock changes between tenants.",
+  "Oakhurst": "Oakhurst is an east Charlotte neighborhood along Monroe Road with post-war cottages and new townhomes. Charlotte Locksmith handles rekeys for first-time buyers, lock replacement on older doors and car and house lockouts in Oakhurst.",
+  "Chantilly": "Chantilly is a small neighborhood between Elizabeth and Plaza Midwood, near Independence Boulevard. Charlotte Locksmith serves its bungalows and newer builds with lockout entry, rekeying and deadbolt upgrades.",
+  "Matthews": "Matthews is southeast of Charlotte along Independence Boulevard (US-74), with a historic downtown and many family neighborhoods. Charlotte Locksmith drives out from South End for house lockouts, rekeys after a move and car key replacement.",
+  "Mint Hill": "Mint Hill is on the east side of Mecklenburg County, a mostly residential town with larger lots. Charlotte Locksmith serves Mint Hill homeowners with rekeys, deadbolt and smart lock installation, and lockouts for homes and vehicles.",
+  "Pineville": "Pineville is just south of Charlotte near the South Carolina line, around Carolina Place Mall and Main Street. Charlotte Locksmith is called for car lockouts and key replacement in the retail parking lots and for rekeys in the neighborhoods around them.",
+  "Huntersville": "Huntersville is north of Charlotte along I-77, on the way to Lake Norman. Charlotte Locksmith serves Huntersville neighborhoods and the shopping areas near Birkdale Village with lockouts, car keys and lock rekeying.",
+  "Concord": "Concord is in Cabarrus County northeast of Charlotte, home to Charlotte Motor Speedway and Concord Mills. Charlotte Locksmith covers Concord for car lockouts and keys, home rekeys and commercial lock work.",
+  "Gastonia": "Gastonia is the Gaston County seat, west of Charlotte on I-85. Charlotte Locksmith makes the trip for car key replacement, lockouts and rekeying for homes and businesses in Gastonia.",
+  "Belmont": "Belmont is a Gaston County town just across the Catawba River from Charlotte, known for Belmont Abbey College and its Main Street. Charlotte Locksmith serves Belmont with house and car lockouts, rekeys and lock installation.",
+  "Monroe": "Monroe is the Union County seat, southeast of Charlotte on US-74. Charlotte Locksmith serves Monroe drivers, homeowners and businesses with car keys, lockouts and rekeying.",
+  "Kannapolis": "Kannapolis is north of Concord, a former mill town rebuilt around its downtown and the North Carolina Research Campus. Charlotte Locksmith covers Kannapolis for lockouts, car key replacement and lock changes.",
+  "Mooresville": "Mooresville is in Iredell County on Lake Norman, known as Race City USA for its racing teams. Charlotte Locksmith serves Mooresville with car key programming, lockouts and lock work for homes and shops.",
+  "Davidson": "Davidson is the college town on Lake Norman, home to Davidson College and a walkable Main Street. Charlotte Locksmith helps residents, students and shop owners here with lockouts, rekeys and new locks.",
+  "Cornelius": "Cornelius is on the Lake Norman shoreline between Huntersville and Davidson. Charlotte Locksmith serves Cornelius homes, condos and businesses with lockouts, rekeying, smart locks and car keys.",
+  "Harrisburg": "Harrisburg is a Cabarrus County town just past the northeast edge of Charlotte, near the speedway. Charlotte Locksmith covers Harrisburg neighborhoods for house lockouts, rekeys for new owners and car key replacement.",
+  "Indian Trail": "Indian Trail is a growing Union County town along US-74 southeast of Charlotte. Charlotte Locksmith serves its subdivisions with rekeys on new homes, deadbolt upgrades and car and house lockouts.",
+  "Stallings": "Stallings sits between Matthews and Indian Trail on the Mecklenburg and Union county line. Charlotte Locksmith drives out to Stallings for lockouts, lock rekeying and car keys made on site.",
+  "Waxhaw": "Waxhaw is a small Union County town south of Charlotte with a historic downtown along the railroad tracks. Charlotte Locksmith serves Waxhaw homes and shops with lockouts, rekeys and lock installation.",
+  "Mount Holly": "Mount Holly is a Gaston County town on the west bank of the Catawba River, northwest of Charlotte. Charlotte Locksmith covers Mount Holly for house and car lockouts, rekeying and car key replacement.",
+  "Fort Mill": "Fort Mill is in York County, South Carolina, just over the state line on I-77 south of Charlotte. Charlotte Locksmith crosses the line for house lockouts, new-home rekeys and car keys in Fort Mill and the neighborhoods around it.",
+  "Rock Hill": "Rock Hill is the largest city in York County, South Carolina, south of Fort Mill on I-77 and home to Winthrop University. Charlotte Locksmith serves Rock Hill for car key replacement, lockouts and rekeying, by appointment or for emergencies."
+ },
+ "replace": [
+  [
+   "Locks, keys and nothing else, for more than a decade.",
+   "A veteran-owned mobile locksmith, based in South End."
+  ],
+  [
+   "across the city and the Eastside",
+   "across Charlotte and the towns around it"
+  ],
+  [
+   "all of Charlotte, the Eastside and the Charlotte metro, Mecklenburg County, the Piedmont and Lake Norman communities around it",
+   "all of Charlotte and Mecklenburg County, the Lake Norman towns to the north, Cabarrus, Union and Gaston counties, and Fort Mill and Rock Hill across the state line"
+  ],
+  [
+   "Serving all of Charlotte and the Eastside",
+   "Serving all of Charlotte and the towns around it"
+  ],
+  [
+   "A Charlotte Locksmith technician is on the road across Charlotte right now, with the tools on the van",
+   "Charlotte Locksmith is a veteran-owned mobile locksmith based on West Tremont Avenue in South End. The van comes to you anywhere in the Charlotte area, with the tools on board"
+  ],
+  [
+   "is a local, mobile locksmith company",
+   "is a veteran-owned, mobile locksmith company"
+  ],
+  [
+   "every hour of every day including holidays",
+   "every day of the week, holidays included. After 9 PM we still take emergency lockout calls"
+  ],
+  [
+   "Licensed, insured, background-checked.",
+   "Insured and background-checked."
+  ],
+  [
+   "from CLT to the Eastside",
+   "from the airport to Lake Norman"
+  ],
+  [
+   "inside Charlotte and the Eastside",
+   "inside Charlotte and the nearby towns"
+  ]
+ ]
+}

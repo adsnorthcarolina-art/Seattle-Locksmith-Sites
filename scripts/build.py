@@ -463,6 +463,9 @@ def render_area(name, kind, f):
                  f"open a door, cut and program a car key, or rekey a home on the spot, so most jobs in {name} are finished in a single visit.")
         nearby_links = "".join(f'<li><a href="/{area_slug(c)}/">{htmlmod.escape(c)}</a></li>' for c in cities[:10])
         nearby_title = "Nearby cities we also serve"
+    own_intro = (f.get("_area_intros") or {}).get(name)  # site-specific paragraph for this area
+    if own_intro:
+        intro = own_intro
     faqs = [
         (f"How fast can a locksmith get to {name}?", f"Usually 20 to 40 minutes. {f['business']} runs mobile units around {f['city']} 24 hours a day; the dispatcher gives you an arrival time for {name} when you call {f['phone']}."),
         (f"Do you charge extra to come to {name}?", f"No. {name} is inside our regular service area, so you pay the same rates as anywhere in {f['city']}. You get a firm price before any work starts, and the estimate is free."),
@@ -554,7 +557,7 @@ def fields(loc):
         "google_url": REVIEWS.get("google_url", "#"), "write_review_url": REVIEWS.get("write_url", "#"),
         "review_link_li": ('\n          <li><a href="%s" target="_blank" rel="noopener">Leave us a Google review</a></li>' % REVIEWS["write_url"]) if "g.page/r/" in REVIEWS.get("write_url", "") else "",
         "review_schema": review_schema(),
-        "_hoods": hoods, "_nearby": nearby, "_nearby_st": loc.get("nearby_st") or {},
+        "_hoods": hoods, "_nearby": nearby, "_nearby_st": loc.get("nearby_st") or {}, "_area_intros": site_content(loc["domain"]).get("area_intros") or {},
         "nicknames": joined(loc.get("nicknames") or []), "area_code": loc.get("area_code", ""),
         "region_terms": joined(loc.get("region_terms") or []), "airport": loc.get("airport", ""),
         "alt_names_schema": "".join(f',"{htmlmod.escape(n.replace("the ", ""), quote=True)}"' for n in (loc.get("nicknames") or [])),
@@ -896,6 +899,34 @@ def refit_meta(site_dir):
         fp.write_text(t)
 
 
+def site_content(domain):
+    """Optional per-site copy: data/content/<domain>.json
+    {"area_intros": {"<area name>": "<intro paragraph>"}, "replace": [["<text in the built page>", "<site-specific text>"], ...]}"""
+    fp = ROOT / "data" / "content" / f"{domain}.json"
+    return json.loads(fp.read_text()) if fp.exists() else {}
+
+
+def apply_site_copy(site_dir, domain):
+    """Swap shared template sentences for this site's own wording. Every pair must match somewhere, so a template
+    change that orphans a site-specific sentence fails the build instead of silently reverting to the shared text."""
+    pairs = site_content(domain).get("replace") or []
+    if not pairs:
+        return
+    hits = [0] * len(pairs)
+    for fp in site_dir.rglob("*.html"):
+        t = fp.read_text()
+        n = t
+        for i, (old, new) in enumerate(pairs):
+            if old in n:
+                hits[i] += 1
+                n = n.replace(old, new)
+        if n != t:
+            fp.write_text(n)
+    missing = [pairs[i][0][:60] for i, h in enumerate(hits) if not h]
+    if missing:
+        raise SystemExit(f"{domain}: site copy not found in built pages: {missing}")
+
+
 LICENSE_RULES = [
     (r"Are you a licensed locksmith serving", "Are you an insured locksmith serving"),
     (r"Are you licensed and insured\?", "Are you insured?"),
@@ -973,6 +1004,7 @@ def build_site(loc, today):
     hours.apply(d, loc.get("hours"))
     if loc.get("no_license_claim"):
         strip_license_claims(d)
+    apply_site_copy(d, loc["domain"])
     if loc.get("strict_titles"):
         refit_meta(d)
     fit_titles(d, f)
