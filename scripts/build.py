@@ -483,6 +483,14 @@ def render_area(name, kind, f):
         "schema_extra": faq_schema(faqs, f) + '<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","serviceType":"Locksmith","name":"Locksmith %s","provider":{"@id":"https://www.%s/#business"},"areaServed":{"@type":"%s","name":"%s"},"url":"https://www.%s%s"}</script>'
                         % (htmlmod.escape(name, quote=True), f["domain"], "Place" if kind == "hood" else "City", htmlmod.escape(name, quote=True), f["domain"], path),
     })
+    # Optional per-area Wikipedia link (loc["area_wiki"] = {area name: article URL}): the first mention of the
+    # area in the intro links to its article, and the Service schema names the same article as sameAs.
+    aw = (f.get("_area_wiki") or {}).get(name)
+    if aw:
+        en = htmlmod.escape(name)
+        pf["a_intro"] = pf["a_intro"].replace(en, f'<a href="{aw}" rel="noopener" style="color:inherit">{en}</a>', 1)
+        q = htmlmod.escape(name, quote=True)
+        pf["schema_extra"] = pf["schema_extra"].replace(f'"name":"{q}"}},"url"', f'"name":"{q}","sameAs":"{aw}"}},"url"', 1)
     pf["content"] = sub(AREA_TPL, pf)
     for k in NAV_KEYS:
         pf[f"cur_{k}"] = 'aria-current="page"' if k == "areas" else ""
@@ -557,7 +565,7 @@ def fields(loc):
         "google_url": REVIEWS.get("google_url", "#"), "write_review_url": REVIEWS.get("write_url", "#"),
         "review_link_li": ('\n          <li><a href="%s" target="_blank" rel="noopener">Leave us a Google review</a></li>' % REVIEWS["write_url"]) if "g.page/r/" in REVIEWS.get("write_url", "") else "",
         "review_schema": review_schema(),
-        "_hoods": hoods, "_nearby": nearby, "_nearby_st": loc.get("nearby_st") or {}, "_area_intros": site_content(loc["domain"]).get("area_intros") or {},
+        "_hoods": hoods, "_nearby": nearby, "_nearby_st": loc.get("nearby_st") or {}, "_area_wiki": loc.get("area_wiki") or {}, "_area_intros": site_content(loc["domain"]).get("area_intros") or {},
         "nicknames": joined(loc.get("nicknames") or []), "area_code": loc.get("area_code", ""),
         "region_terms": joined(loc.get("region_terms") or []), "airport": loc.get("airport", ""),
         "alt_names_schema": "".join(f',"{htmlmod.escape(n.replace("the ", ""), quote=True)}"' for n in (loc.get("nicknames") or [])),
