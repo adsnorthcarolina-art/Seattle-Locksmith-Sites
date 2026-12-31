@@ -1727,6 +1727,80 @@
   "subnav": true,
   "owned": "Veteran-owned",
   "no_license_claim": true,
+  "gallery": [
+   [
+    "job-01.jpg",
+    "Car keys cut and programmed for a driver in {{city}}",
+    750,
+    1000
+   ],
+   [
+    "job-02.jpg",
+    "New key fob programmed on site in {{city}}",
+    750,
+    1000
+   ],
+   [
+    "job-24.jpg",
+    "Smart key made for a driver in {{city}}",
+    750,
+    1000
+   ],
+   [
+    "job-05.jpg",
+    "Keypad deadbolt installed on a front door in {{city}}",
+    594,
+    1000
+   ],
+   [
+    "job-08.jpg",
+    "Keypad lever lock installed on a commercial door in {{city}}",
+    805,
+    1000
+   ],
+   [
+    "job-21.jpg",
+    "Deadbolt installed on a wood door in {{city}}",
+    750,
+    1000
+   ],
+   [
+    "job-03.jpg",
+    "Car key programmed with a diagnostic tool by {{business}}",
+    604,
+    1000
+   ],
+   [
+    "job-22.jpg",
+    "Ignition lock cylinder removed for repair by {{business}}",
+    750,
+    1000
+   ],
+   [
+    "job-09.jpg",
+    "Door knob and latch repaired in {{city}}",
+    1000,
+    750
+   ],
+   [
+    "job-06.jpg",
+    "Safe opened by {{business}} in {{city}}",
+    802,
+    1000
+   ],
+   [
+    "job-19.jpg",
+    "Key cutting machine on the {{business}} van",
+    750,
+    1000
+   ],
+   [
+    "g0.jpg",
+    "Car door lock tested after a new key was cut in {{city}}",
+    1200,
+    800
+   ]
+  ],
   "prices": {
    "emergency-lockout-service": 45,
    "car-lockout-service": 45,
