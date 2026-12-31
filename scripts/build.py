@@ -226,9 +226,9 @@ GTM_BODY = """<noscript><iframe src="https://www.googletagmanager.com/ns.html?id
 BLOG_DIR = T / "blog"
 
 
-def blog_posts():
+def blog_posts(folder=None):
     posts = []
-    for fp in sorted(BLOG_DIR.glob("*.html")):
+    for fp in sorted((folder or BLOG_DIR).glob("*.html")):
         src = fp.read_text()
         meta = dict(re.findall(r"<!-- (\w+): (.*?) -->", src))
         body = re.sub(r"<!-- \w+: .*? -->\n?", "", src)
@@ -790,6 +790,9 @@ def select_site_assets(loc):
     REVIEWS = json.loads(rf.read_text()) if rf.exists() else DEFAULT_REVIEWS
     GALLERY = [tuple(x) for x in loc["gallery"]] if loc.get("gallery") else DEFAULT_GALLERY
     POSTS = [p for p in ALL_POSTS if p["slug"] in loc["blog"]] if loc.get("blog") else ALL_POSTS
+    own_blog = ROOT / "data" / "blog" / d  # a site's own articles replace the shared ones
+    if own_blog.is_dir() and any(own_blog.glob("*.html")):
+        POSTS = blog_posts(own_blog)
 
 
 def version_images(site_dir):
