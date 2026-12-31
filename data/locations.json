@@ -1727,6 +1727,27 @@
   "subnav": true,
   "owned": "Veteran-owned",
   "no_license_claim": true,
+  "prices": {
+   "emergency-lockout-service": 45,
+   "car-lockout-service": 45,
+   "car-key-replacement": 75,
+   "key-fob-programming": 45,
+   "ignition-repair": 35,
+   "broken-key-extraction": 35,
+   "lock-rekeying": 45,
+   "deadbolt-lock-installation": 45,
+   "smart-lock-installation": 55,
+   "commercial-locksmith-access-control": 35,
+   "safe-opening": 45,
+   "key-duplication": 25,
+   "house-lockout-service": 65,
+   "commercial-lockout-service": 65,
+   "spare-car-key": 25,
+   "car-door-lock-repair": 45,
+   "lock-repair": 35,
+   "high-security-locks": 35,
+   "master-key-systems": 45
+  },
   "geo": [
    35.2106,
    -80.8617

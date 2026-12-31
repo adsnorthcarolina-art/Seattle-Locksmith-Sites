@@ -83,5 +83,59 @@
    "inside Charlotte and the Eastside",
    "inside Charlotte and the nearby towns"
   ]
+ ],
+ "replace_re": [
+  [
+   "Usually 20 to 40 minutes\\. ",
+   "It depends on where you are and where the van is. "
+  ],
+  [
+   "Most (?:calls|lockouts) in Charlotte are reached within 20 to 40 minutes\\. ",
+   "Arrival time depends on where you are and where the van is. "
+  ],
+  [
+   "the dispatcher gives you an arrival time",
+   "the technician gives you an arrival time"
+  ],
+  [
+   "The dispatcher gives you an arrival time",
+   "The technician gives you an arrival time"
+  ],
+  [
+   " — usually within the hour in Charlotte",
+   " from the technician"
+  ],
+  [
+   ", usually within the hour, with no damage",
+   ", with no damage"
+  ],
+  [
+   "reach most ([^.]{0,200}?) within the hour and open",
+   "come to \\1 and open"
+  ],
+  [
+   "a technician is usually 20 to 40 minutes away",
+   "the technician gives you an arrival time when you call"
+  ],
+  [
+   ", so most lockouts are opened within the hour",
+   ", so the nearest one takes your call"
+  ],
+  [
+   " and most Charlotte calls are reached within the hour",
+   "; the technician gives you an arrival time when you call"
+  ],
+  [
+   "we can usually be there within the hour",
+   "we come to you, and the technician gives you an arrival time when you call"
+  ],
+  [
+   "and gives you an arrival time before you hang up",
+   "and the technician gives you an arrival time"
+  ],
+  [
+   "plus 20 to 40 minutes travel inside Charlotte",
+   "plus travel time"
+  ]
  ]
 }

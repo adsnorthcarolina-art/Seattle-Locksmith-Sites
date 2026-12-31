@@ -901,7 +901,8 @@ def refit_meta(site_dir):
 
 def site_content(domain):
     """Optional per-site copy: data/content/<domain>.json
-    {"area_intros": {"<area name>": "<intro paragraph>"}, "replace": [["<text in the built page>", "<site-specific text>"], ...]}"""
+    {"area_intros": {"<area name>": "<intro paragraph>"}, "replace": [["<text in the built page>", "<site-specific text>"], ...],
+     "replace_re": [["<regular expression>", "<replacement>"], ...]}"""
     fp = ROOT / "data" / "content" / f"{domain}.json"
     return json.loads(fp.read_text()) if fp.exists() else {}
 
@@ -909,20 +910,26 @@ def site_content(domain):
 def apply_site_copy(site_dir, domain):
     """Swap shared template sentences for this site's own wording. Every pair must match somewhere, so a template
     change that orphans a site-specific sentence fails the build instead of silently reverting to the shared text."""
-    pairs = site_content(domain).get("replace") or []
-    if not pairs:
+    content = site_content(domain)
+    pairs = content.get("replace") or []
+    rx = [(re.compile(pat), rep) for pat, rep in (content.get("replace_re") or [])]  # same idea, regular expressions
+    if not pairs and not rx:
         return
-    hits = [0] * len(pairs)
+    hits = [0] * (len(pairs) + len(rx))
     for fp in site_dir.rglob("*.html"):
         t = fp.read_text()
         n = t
+        for i, (pat, rep) in enumerate(rx):
+            n, k = pat.subn(rep, n)
+            hits[len(pairs) + i] += k
         for i, (old, new) in enumerate(pairs):
             if old in n:
                 hits[i] += 1
                 n = n.replace(old, new)
         if n != t:
             fp.write_text(n)
-    missing = [pairs[i][0][:60] for i, h in enumerate(hits) if not h]
+    names = [q[0] for q in pairs] + [q[0].pattern for q in rx]
+    missing = [names[i][:60] for i, h in enumerate(hits) if not h]
     if missing:
         raise SystemExit(f"{domain}: site copy not found in built pages: {missing}")
 
